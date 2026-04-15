@@ -1,0 +1,581 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-15T22:49:48 IST" name="AutomationExerciseSuite" finished-at="2026-04-15T22:52:49 IST" duration-ms="181343">
+    <groups>
+    </groups>
+    <test started-at="2026-04-15T22:49:48 IST" name="Signup Test" finished-at="2026-04-15T22:50:36 IST" duration-ms="48141">
+      <class name="com.srm.tests.SignupTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.srm.tests.SignupTest@17503f6b]" started-at="2026-04-15T22:49:49 IST" name="setUp" finished-at="2026-04-15T22:49:55 IST" duration-ms="5223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="signupTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.srm.tests.SignupTest@17503f6b]" started-at="2026-04-15T22:49:55 IST" name="signupTest" data-provider="signupData" finished-at="2026-04-15T22:50:04 IST" duration-ms="9706" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[saman]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[nadella]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Mrs]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[10]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[May]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[2004]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[sailajabyreddy@gmail.com]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[SRM]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[street 1]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[guntur]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[Andhra Pradesh]]>
+              </value>
+            </param>
+            <param index="12">
+              <value>
+                <![CDATA[542201]]>
+              </value>
+            </param>
+            <param index="13">
+              <value>
+                <![CDATA[2147483647]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signupTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.srm.tests.SignupTest@17503f6b]" started-at="2026-04-15T22:50:05 IST" name="tearDown" finished-at="2026-04-15T22:50:06 IST" duration-ms="1064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.srm.tests.SignupTest@17503f6b]" started-at="2026-04-15T22:50:06 IST" name="setUp" finished-at="2026-04-15T22:50:09 IST" duration-ms="3070" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="signupTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.srm.tests.SignupTest@17503f6b]" started-at="2026-04-15T22:50:09 IST" name="signupTest" data-provider="signupData" finished-at="2026-04-15T22:50:18 IST" duration-ms="8813" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Aish]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wath]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Mr]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[16]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[June]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[2007]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[aishwaryakatakamsetty@gmail.com]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[789456]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[KL]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[street 2]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[Vijayawada]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[Andhra Pradesh]]>
+              </value>
+            </param>
+            <param index="12">
+              <value>
+                <![CDATA[544203]]>
+              </value>
+            </param>
+            <param index="13">
+              <value>
+                <![CDATA[1236985478]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signupTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.srm.tests.SignupTest@17503f6b]" started-at="2026-04-15T22:50:18 IST" name="tearDown" finished-at="2026-04-15T22:50:19 IST" duration-ms="737" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.srm.tests.SignupTest@17503f6b]" started-at="2026-04-15T22:50:19 IST" name="setUp" finished-at="2026-04-15T22:50:24 IST" duration-ms="5077" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="signupTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.srm.tests.SignupTest@17503f6b]" started-at="2026-04-15T22:50:24 IST" name="signupTest" data-provider="signupData" finished-at="2026-04-15T22:50:35 IST" duration-ms="11007" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[San]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[das]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Mrs]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[July]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[2009]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[paruchurisantosh@gmail.com]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[20605]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[LM]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[street 1]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[Vizag]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[Andhra Pradesh]]>
+              </value>
+            </param>
+            <param index="12">
+              <value>
+                <![CDATA[500762]]>
+              </value>
+            </param>
+            <param index="13">
+              <value>
+                <![CDATA[2147483647]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signupTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.srm.tests.SignupTest@17503f6b]" started-at="2026-04-15T22:50:35 IST" name="tearDown" finished-at="2026-04-15T22:50:36 IST" duration-ms="900" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.srm.tests.SignupTest -->
+    </test> <!-- Signup Test -->
+    <test started-at="2026-04-15T22:50:36 IST" name="Login Test" finished-at="2026-04-15T22:51:20 IST" duration-ms="44084">
+      <class name="com.srm.tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.srm.tests.LoginTest@928763c]" started-at="2026-04-15T22:50:36 IST" name="setUp" finished-at="2026-04-15T22:50:39 IST" duration-ms="2455" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.srm.tests.LoginTest@928763c]" started-at="2026-04-15T22:50:39 IST" name="loginTest" data-provider="signupData" finished-at="2026-04-15T22:50:47 IST" duration-ms="7762" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[saman]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[nadella]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Mrs]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[10]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[May]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[2004]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[sailajabyreddy@gmail.com]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[SRM]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[street 1]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[guntur]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[Andhra Pradesh]]>
+              </value>
+            </param>
+            <param index="12">
+              <value>
+                <![CDATA[542201]]>
+              </value>
+            </param>
+            <param index="13">
+              <value>
+                <![CDATA[2147483647]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.srm.tests.LoginTest@928763c]" started-at="2026-04-15T22:50:47 IST" name="tearDown" finished-at="2026-04-15T22:50:48 IST" duration-ms="976" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.srm.tests.LoginTest@928763c]" started-at="2026-04-15T22:50:48 IST" name="setUp" finished-at="2026-04-15T22:50:52 IST" duration-ms="4150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.srm.tests.LoginTest@928763c]" started-at="2026-04-15T22:50:52 IST" name="loginTest" data-provider="signupData" finished-at="2026-04-15T22:51:00 IST" duration-ms="8098" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Aish]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[wath]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Mr]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[16]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[June]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[2007]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[aishwaryakatakamsetty@gmail.com]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[789456]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[KL]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[street 2]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[Vijayawada]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[Andhra Pradesh]]>
+              </value>
+            </param>
+            <param index="12">
+              <value>
+                <![CDATA[544203]]>
+              </value>
+            </param>
+            <param index="13">
+              <value>
+                <![CDATA[1236985478]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.srm.tests.LoginTest@928763c]" started-at="2026-04-15T22:51:00 IST" name="tearDown" finished-at="2026-04-15T22:51:01 IST" duration-ms="981" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.srm.tests.LoginTest@928763c]" started-at="2026-04-15T22:51:01 IST" name="setUp" finished-at="2026-04-15T22:51:10 IST" duration-ms="8931" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.srm.tests.LoginTest@928763c]" started-at="2026-04-15T22:51:10 IST" name="loginTest" data-provider="signupData" finished-at="2026-04-15T22:51:19 IST" duration-ms="8863" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[San]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[das]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Mrs]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[July]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[2009]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[paruchurisantosh@gmail.com]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[20605]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[LM]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[street 1]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[Vizag]]>
+              </value>
+            </param>
+            <param index="11">
+              <value>
+                <![CDATA[Andhra Pradesh]]>
+              </value>
+            </param>
+            <param index="12">
+              <value>
+                <![CDATA[500762]]>
+              </value>
+            </param>
+            <param index="13">
+              <value>
+                <![CDATA[2147483647]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.srm.tests.LoginTest@928763c]" started-at="2026-04-15T22:51:19 IST" name="tearDown" finished-at="2026-04-15T22:51:20 IST" duration-ms="1106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.srm.tests.LoginTest -->
+    </test> <!-- Login Test -->
+    <test started-at="2026-04-15T22:51:21 IST" name="Products Test" finished-at="2026-04-15T22:51:59 IST" duration-ms="38974">
+      <class name="com.srm.tests.ProductsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.srm.tests.ProductsTest@dc9876b]" started-at="2026-04-15T22:51:21 IST" name="setUp" finished-at="2026-04-15T22:51:24 IST" duration-ms="3107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="searchProductTest()[pri:0, instance:com.srm.tests.ProductsTest@dc9876b]" started-at="2026-04-15T22:51:24 IST" name="searchProductTest" finished-at="2026-04-15T22:51:58 IST" duration-ms="34566" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchProductTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.srm.tests.ProductsTest@dc9876b]" started-at="2026-04-15T22:51:58 IST" name="tearDown" finished-at="2026-04-15T22:51:59 IST" duration-ms="1018" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.srm.tests.ProductsTest -->
+    </test> <!-- Products Test -->
+    <test started-at="2026-04-15T22:52:00 IST" name="Checkout Flow Test" finished-at="2026-04-15T22:52:34 IST" duration-ms="34218">
+      <class name="com.srm.tests.CheckoutFlowTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.srm.tests.CheckoutFlowTest@75c56eb9]" started-at="2026-04-15T22:52:00 IST" name="setUp" finished-at="2026-04-15T22:52:04 IST" duration-ms="4267" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="fullCheckoutFlow()[pri:0, instance:com.srm.tests.CheckoutFlowTest@75c56eb9]" started-at="2026-04-15T22:52:04 IST" name="fullCheckoutFlow" finished-at="2026-04-15T22:52:32 IST" duration-ms="28604" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fullCheckoutFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.srm.tests.CheckoutFlowTest@75c56eb9]" started-at="2026-04-15T22:52:33 IST" name="tearDown" finished-at="2026-04-15T22:52:34 IST" duration-ms="1154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.srm.tests.CheckoutFlowTest -->
+    </test> <!-- Checkout Flow Test -->
+    <test started-at="2026-04-15T22:52:34 IST" name="Validation Test" finished-at="2026-04-15T22:52:49 IST" duration-ms="15435">
+      <class name="com.srm.tests.ValidationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.srm.tests.ValidationTest@56dc1551]" started-at="2026-04-15T22:52:34 IST" name="setUp" finished-at="2026-04-15T22:52:38 IST" duration-ms="3816" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="emptyLoginTest()[pri:0, instance:com.srm.tests.ValidationTest@56dc1551]" started-at="2026-04-15T22:52:38 IST" name="emptyLoginTest" finished-at="2026-04-15T22:52:41 IST" duration-ms="3140" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyLoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.srm.tests.ValidationTest@56dc1551]" started-at="2026-04-15T22:52:41 IST" name="tearDown" finished-at="2026-04-15T22:52:42 IST" duration-ms="893" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.srm.tests.ValidationTest@56dc1551]" started-at="2026-04-15T22:52:42 IST" name="setUp" finished-at="2026-04-15T22:52:46 IST" duration-ms="4053" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="invalidLoginTest()[pri:0, instance:com.srm.tests.ValidationTest@56dc1551]" started-at="2026-04-15T22:52:46 IST" name="invalidLoginTest" finished-at="2026-04-15T22:52:48 IST" duration-ms="2321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.srm.tests.ValidationTest@56dc1551]" started-at="2026-04-15T22:52:48 IST" name="tearDown" finished-at="2026-04-15T22:52:49 IST" duration-ms="725" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.srm.tests.ValidationTest -->
+    </test> <!-- Validation Test -->
+  </suite> <!-- AutomationExerciseSuite -->
+</testng-results>
